@@ -1,0 +1,4 @@
+---
+perform_reboot: true
+reboot_with_users: true
+reboot_time: "01:00"
